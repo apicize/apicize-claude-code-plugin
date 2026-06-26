@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.swp
+
+# Node (crypto.mjs uses only built-ins, but guard against stray installs)
+node_modules/
+npm-debug.log*
+
+# Claude Code local (non-shared) settings
+.claude/settings.local.json
+
+# Apicize secrets / run artifacts — never commit
+*.apicize-priv
+globals.json
+*.trace
+results.json
+report.csv

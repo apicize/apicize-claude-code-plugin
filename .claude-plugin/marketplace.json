@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "apicize-marketplace",
+  "description": "Claude Code plugins for the Apicize HTTP testing tool",
+  "owner": {
+    "name": "Jason Terando",
+    "email": "jason.t@digitalroominc.com"
+  },
+  "plugins": [
+    {
+      "name": "apicize",
+      "source": "./plugins/apicize",
+      "description": "Automate Apicize: workbooks, encrypted parameter files, OpenAPI import, test authoring, and running tests."
+    }
+  ]
+}

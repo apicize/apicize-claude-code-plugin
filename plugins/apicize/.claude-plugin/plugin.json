@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "apicize",
+  "displayName": "Apicize",
+  "version": "1.0.0",
+  "description": "Automate the Apicize HTTP testing tool: create/edit workbooks, private (.apicize-priv) and global (globals.json) parameter files with encryption support, import OpenAPI specs, author tests, and run workbooks with result reporting.",
+  "author": {
+    "name": "Jason T.",
+    "email": "jason.t@digitalroominc.com"
+  },
+  "keywords": ["apicize", "http", "api-testing", "openapi", "rest"],
+  "license": "MIT"
+}
